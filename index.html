@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Joyeux anniversaire Hadil 💖</title>
-<meta name="claude:search" content="Petit site surprise d’anniversaire pour Hadil. Un compte à rebours jusqu’à minuit le 10 décembre, puis des messages d’amour et des surprises à découvrir en touchant des cartes. Style romantique rose, avec des cœurs qui flottent.">
+<meta name="description" content="Une surprise d’anniversaire pour Hadil : une lettre d’amour, des souvenirs, des promesses et des petits cadeaux à découvrir.">
 <style>
 :root{--bg:#fff0f5;--card:#ffffff;--text:#4a1d33;--muted:#8a5a72;--accent:#e0306b;--accent2:#ff8fb1;--shadow:rgba(224,48,107,.18);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1d0f17;--card:#2b1621;--text:#ffe6ef;--muted:#d9a3ba;--accent:#ff5c93;--accent2:#b8305e;--shadow:rgba(0,0,0,.4)}}
@@ -47,6 +47,17 @@ h2{color:var(--accent);margin:34px 0 6px;font-size:1.5rem}
 .develop img{animation:dev 7s ease-out forwards}
 @keyframes dev{from{filter:blur(16px) sepia(1) brightness(1.7) contrast(.5);opacity:.5}to{filter:none;opacity:1}}
 .hidden{display:none}
+
+.love-letter{margin:34px 0 24px;padding:26px 22px;background:linear-gradient(145deg,var(--card),rgba(255,224,235,.72));border:1px solid rgba(224,48,107,.18);border-radius:24px;box-shadow:0 10px 28px var(--shadow);text-align:left;line-height:1.85}
+.love-letter h2{text-align:center;margin:8px 0 22px}
+.love-letter p{font-size:1.03rem;margin:0 0 14px}
+.letter-mark{text-align:center;text-transform:uppercase;letter-spacing:.16em;font-size:.7rem;color:var(--muted)}
+.signature{text-align:center!important;margin-top:24px!important;color:var(--accent);font-family:"Brush Script MT","Segoe Script",cursive;font-size:1.28rem!important}
+.promise-section{margin:34px 0;text-align:left}
+.promise-section h2{text-align:center}
+.promise{display:flex;align-items:flex-start;gap:14px;background:var(--card);padding:14px 16px;border-radius:16px;margin:10px 0;box-shadow:0 5px 16px var(--shadow)}
+.promise span{font-weight:bold;color:var(--accent);font-size:1.1rem}
+.promise p{margin:0;line-height:1.55}
 </style>
 </head>
 <body>
@@ -56,30 +67,49 @@ h2{color:var(--accent);margin:34px 0 6px;font-size:1.5rem}
 <section id="wait">
   <div class="big">💌</div>
   <h1>Hadil, patience mon amour…</h1>
-  <p class="sub">Ta surprise s’ouvre à minuit pile.<br>Plus l’heure approche, plus la photo devient nette 📸</p>
+  <p class="sub">J’ai préparé quelques mots que je ne voulais pas laisser dans un simple message.<br>Chaque seconde nous rapproche de ta surprise. 💌</p>
   <div class="photo-wrap"><div class="polaroid"><img id="teaser" alt=""><div class="cap">bientôt nette… 💖</div></div></div>
   <div class="count">
     <div><b id="h">--</b><span>heures</span></div>
     <div><b id="m">--</b><span>min</span></div>
     <div><b id="s">--</b><span>sec</span></div>
   </div>
-  <p class="sub">Reviens à 00:00 ✨</p>
+  <p class="sub">Une surprise préparée avec tout mon cœur. À très vite, mon amour. ✨</p>
 </section>
 
 <section id="party" class="hidden">
   <div class="big">🎂</div>
   <h1>Joyeux anniversaire Hadil !</h1>
   <div class="photo-wrap"><div class="polaroid develop"><img id="pic" alt="Hadil"><div class="cap">Hadil · 10.12 💖</div></div></div>
-  <p class="sub">10 décembre · Ce site est rien que pour toi 💖<br>Touche chaque carte pour la découvrir</p>
-  <button class="go" id="music">🎵 Écouter ta chanson</button>
+  <p class="sub">10 décembre · Aujourd’hui, le monde te célèbre… et moi encore plus. 💖<br>Prends ton temps : chaque mot a été choisi pour toi.</p>
+  <button class="go" id="music">🎵 Une petite mélodie pour toi</button>
   <div class="grid" id="grid"></div>
-  <h2>🎟️ Tes bons cadeaux</h2>
-  <p class="sub">Valables aujourd’hui et toute l’année</p>
+  <section class="love-letter">
+    <div class="letter-mark">À lire doucement, mon amour</div>
+    <h2>💌 Une lettre que je voulais t’écrire</h2>
+    <p>Hadil,</p>
+    <p>Je pourrais t’écrire mille messages et avoir encore l’impression de ne pas trouver les mots assez justes. Depuis le 1er juillet, tu as pris une place particulière dans ma vie. Tu m’as fait découvrir des émotions nouvelles, des petits bonheurs auxquels je pense encore longtemps après qu’ils sont passés.</p>
+    <p>J’aime nos moments simples autant que les moments exceptionnels. J’aime apprendre à te connaître, découvrir tes pensées, tes envies, tes rêves et même ces petits détails que tu ne remarques peut-être pas toi-même. Je ne veux pas seulement être là quand tout va bien : je veux aussi savoir t’écouter quand les journées sont lourdes, te soutenir sans te juger et respecter ton besoin d’espace quand tu en as besoin.</p>
+    <p>Je sais que je suis parfois maladroit et que je ne trouve pas toujours la bonne façon de dire les choses. Mais je veux continuer à apprendre, à faire attention à tes sentiments et à te montrer par mes actes que tu comptes énormément pour moi.</p>
+    <p>Pour ton anniversaire, je ne te souhaite pas seulement une belle journée. Je te souhaite une vie pleine de raisons de sourire, de projets qui réussissent, de paix dans le cœur et de personnes qui prennent soin de toi comme tu le mérites.</p>
+    <p class="signature">Je suis heureux que notre histoire ait commencé. Et j’espère de tout mon cœur que ce n’est que le début de beaucoup de beaux chapitres.<br><strong>Je t’aime, Hadil. ❤️</strong></p>
+  </section>
+  <section class="promise-section">
+    <h2>🤍 Quelques promesses, pas juste des mots</h2>
+    <div class="promise"><span>01</span><p>Continuer à t’écouter, même quand je ne comprends pas tout du premier coup.</p></div>
+    <div class="promise"><span>02</span><p>Respecter tes sentiments, ton rythme et tes limites, toujours.</p></div>
+    <div class="promise"><span>03</span><p>Célébrer tes réussites comme si elles étaient les miennes et t’encourager dans tes rêves.</p></div>
+    <div class="promise"><span>04</span><p>Ne jamais oublier que les petites attentions comptent autant que les grandes déclarations.</p></div>
+    <div class="promise"><span>05</span><p>Choisir la sincérité, la patience et les efforts, même quand c’est plus facile de se taire.</p></div>
+  </section>
+  <h2>🎟️ Tes petits moments à réclamer</h2>
+  <p class="sub">Des souvenirs à fabriquer ensemble, quand tu en as envie. Pas de date d’expiration. 💗</p>
   <div class="grid" id="coupons"></div>
-  <h2>💭 Mini-quiz</h2>
+  <h2>💭 Voyons si tu connais mon cœur</h2>
+  <p class="sub">Il n’y a pas de mauvaise réponse… sauf si tu dis que je ne t’aime pas. 😌</p>
   <div id="quiz"></div>
   <div class="final" id="final" style="display:none">
-    <p>Je t’aime, Hadil. Aujourd’hui et tous les jours d’après. 🌹</p>
+    <p>Et si tu as tout lu jusqu’ici, retiens juste une chose : tu es précieuse pour moi. Merci d’être toi, Hadil. Aujourd’hui, demain et dans tous les beaux jours qu’on espère vivre. 🌹</p>
     <button class="go" id="boom">Une dernière surprise 🎁</button>
   </div>
 </section>
@@ -88,13 +118,15 @@ h2{color:var(--accent);margin:34px 0 6px;font-size:1.5rem}
 <script>
 // ===== À PERSONNALISER : change les textes ici =====
 var CARDS = [
-  {t:"💖 Ton cadeau n°1", b:"Joyeux anniversaire mon cœur ! Tu es la plus belle chose qui me soit arrivée. Avec toi, chaque jour devient une fête."},
-  {t:"🌙 Ce que j’aime chez toi", b:"Ton sourire, ta façon de me comprendre sans que je parle, et ta douceur qui rend tout plus facile."},
-  {t:"✨ Mon souhait pour toi", b:"Que cette nouvelle année t’apporte le bonheur, la réussite et tous tes rêves. Je serai là à chaque étape."},
-  {t:"📸 Notre souvenir préféré", b:"Depuis notre rencontre le 1er juillet, chaque moment avec toi est devenu un souvenir précieux. Et j’ai hâte d’en créer encore beaucoup d’autres. ❤️"},
-  {t:"🎁 Astuce du jour", b:"Aujourd’hui c’est toi la reine : tu choisis le programme, le resto et le dessert. Moi, j’obéis 😄"},
-  {t:"🔐 Un secret", b:"Tu me rends meilleur, simplement en étant toi. Merci d’exister, Hadil."},
-  {t:"📅 Rendez-vous", b:"Une jolie surprise t’attend aujourd’hui. Prépare-toi à profiter de ta journée, ma princesse. 😉❤️"}
+  {t:"💌 Si je pouvais te donner un cadeau", b:"Je ne peux pas emballer tous les moments heureux que je te souhaite. Alors je t’offre quelque chose de plus simple : ma présence, mon écoute, mes encouragements et tout l’amour que j’ai envie de te donner. Joyeux anniversaire, mon cœur."},
+  {t:"🌙 Les détails qui me font craquer", b:"Ton sourire quand tu es heureuse, ta voix, tes petites habitudes, ta façon de raconter ta journée… Ce sont parfois des détails tout simples, mais ce sont eux qui rendent mes journées plus belles."},
+  {t:"✨ Ce que je te souhaite", b:"Je te souhaite une année douce, remplie de réussite, de santé, de belles surprises et de rêves qui deviennent réalité. Et quand une journée sera moins facile, j’espère pouvoir être une épaule, un refuge et un sourire pour toi."},
+  {t:"📖 Notre premier chapitre", b:"Le 1er juillet restera une date spéciale pour moi. Je ne savais pas encore tout ce que cette rencontre allait changer, ni tous les souvenirs qu’on allait commencer à construire. Aujourd’hui, je suis heureux que nos chemins se soient croisés."},
+  {t:"🫶 Une vérité sur moi", b:"Je ne suis pas toujours le meilleur pour trouver les mots, et parfois je réfléchis beaucoup trop. Mais ce que je ressens pour toi est sincère. J’apprends, je grandis et j’ai envie de faire les choses bien, avec toi."},
+  {t:"🤍 Ma promesse", b:"Je ne te promets pas une histoire sans désaccords ni journées compliquées. Je te promets de faire des efforts, de parler avec sincérité, de respecter ton cœur et de ne jamais considérer ton amour comme quelque chose d’acquis."},
+  {t:"🌷 Juste parce que c’est toi", b:"Tu n’as pas besoin d’être parfaite, ni de sourire tout le temps, ni de faire semblant d’aller bien. J’aime la personne que tu es, dans tes grands bonheurs comme dans tes petits moments de doute."},
+  {t:"🔭 Ce que j’espère pour nous", b:"Encore des fous rires, des escapades improvisées, des soirées qui passent trop vite, des photos qu’on regardera plus tard et surtout beaucoup de beaux souvenirs à raconter. J’ai envie de découvrir la suite avec toi."},
+  {t:"❤️ Mon dernier mot", b:"Si je devais recommencer cette journée, je choisirais encore de te rencontrer. Merci d’être entrée dans ma vie, Hadil. Je t’aime, et je te souhaite le plus beau des anniversaires."}
 ];
 var BIRTHDAY = new Date(2026, 11, 10, 0, 0, 0); // minuit, heure locale
 // ====================================================
@@ -145,15 +177,17 @@ document.getElementById('boom').onclick = function(){
 
 // ===== Bons cadeaux et quiz (à modifier) =====
 var COUPONS = [
-  ["🍽️ Un dîner romantique", "Au restaurant de ton choix. Tu commandes tout ce que tu veux."],
-  ["🎬 Une soirée film", "Tu choisis le film, je prépare les snacks. Zéro dispute."],
-  ["🤗 Câlins illimités", "Valable à tout moment, sans date limite."],
-  ["🌹 Une sortie surprise", "Je choisis l’endroit, tu n’as qu’à venir."]
+  ["🍝 Un dîner rien qu’à nous", "Un endroit que tu aimes, un bon repas et surtout du temps pour nous, sans regarder l’heure."],
+  ["🌌 Une soirée à refaire le monde", "Une balade, un endroit calme et toutes les conversations qu’on n’a jamais envie de terminer."],
+  ["🎬 Ton film, mes attentions", "Tu choisis le film. Je m’occupe des snacks, du plaid et de rendre la soirée encore plus douce."],
+  ["🧳 Une escapade surprise", "Une petite aventure à deux, loin de la routine. La destination reste secrète jusqu’au départ."],
+  ["💆 Une journée 100 % toi", "Tu choisis le programme, le rythme et les envies. Aujourd’hui, je veux surtout te voir heureuse."],
+  ["💌 Une lettre quand tu veux", "À réclamer les jours où tu as besoin de douceur, d’un rappel de combien tu comptes pour moi."]
 ];
 var QUIZ = [
-  {q:"Qui aime le plus l’autre ?", o:[["Moi","Impossible, j’ai trop d’avance 😄"],["Toi","Mauvaise réponse… c’est moi ! 😉"],["Les deux","Bonne réponse, mais je gagne quand même 💖"]]},
-  {q:"Que veux-tu pour ton anniversaire ?", o:[["Un gâteau","Il t’attend, promis 🎂"],["Un câlin","Livraison immédiate 🤗"],["Les deux","Alors c’est parti 💕"]]},
-  {q:"Combien de temps vais-je t’aimer ?", o:[["1 an","Trop court !"],["10 ans","Encore trop court !"],["Toujours","Exactement. Toujours 💖"]]}
+  {q:"Quel est mon souvenir préféré ?", o:[["Notre rencontre","Le 1er juillet a une place à part dans mon cœur. ❤️"],["Un gâteau","J’aime les gâteaux, mais pas autant que toi 😄"],["Un voyage","On en créera plein d’autres ensemble. ✈️"]]},
+  {q:"Qu’est-ce que je veux le plus pour toi ?", o:[["Des cadeaux","Les cadeaux sont jolis, mais ton bonheur passe avant tout. 🎁"],["Que tu sois heureuse","Exactement. Même les jours ordinaires, tu mérites le meilleur. 🤍"],["Des vacances","Ça aussi, on le fera ! 🌴"]]},
+  {q:"Combien de temps ai-je envie de construire avec toi ?", o:[["Quelques jours","Beaucoup trop peu !"],["Quelques mois","J’espère bien plus que ça."],["Un avenir à deux","C’est cette belle possibilité que j’ai envie de construire, pas à pas. ❤️"]]}
 ];
 var cg = document.getElementById('coupons');
 COUPONS.forEach(function(c){
